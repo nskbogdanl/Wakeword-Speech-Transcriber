@@ -4,23 +4,18 @@ A real-time offline speech recognition system based on Vosk with wake-word detec
 
 When a trigger word is detected, the system captures surrounding speech context (before and after the event) and saves it as a structured transcription log.
 
----
-
 ## Features
 - Real-time audio stream processing
 - Wake-word / trigger-word detection
 - Pre-trigger and post-trigger audio buffering
 - Offline speech recognition (no internet required)
 - Automatic structured transcription logging
----
 
 ## Tech Stack
 - Python 3.10+
 - Vosk (offline speech recognition)
 - sounddevice (audio stream input)
 - JSON parsing for recognition results
-
----
 
 ## Project Structure
 
@@ -41,7 +36,6 @@ When a trigger word is detected, the system captures surrounding speech context 
 │
 └── README.md
 ```
----
 
 ## Configuration
 
@@ -52,15 +46,12 @@ TRIGGER_WORD = "Стоп"  # or other word
 RECORD_DURATION = 10  # seconds after trigger  
 BUFFER_DURATION = 10  # seconds before trigger  
 ```
----
 
 ## Installation
 
 ```bash
 pip install vosk sounddevice
 ```
-
----
 
 ## Usage
 
@@ -76,8 +67,6 @@ main.py
    - save following speech
    - write everything to file
 
----
-
 ## Output
 
 Results are saved in:
@@ -88,7 +77,6 @@ Format:
 ```
 [YYYY-MM-DD HH:MM:SS] recognized speech text
 ```
----
 
 ## How it works
 - Microphone audio is streamed in real time
@@ -104,14 +92,10 @@ Format:
 q
 ```
 
----
-
 ## Author
 
 Bogdan Lomp  
 GitHub: [Wakeword-speech-transcriber](https://github.com/nskbogdanl/Wakeword-speech-transcriber)
-
----
 
 ## Notes
 - Fully offline after model download
