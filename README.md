@@ -92,11 +92,11 @@ Format:
 q
 ```
 
-## Author
-
-Bogdan Lomp  
-GitHub: [Wakeword-speech-transcriber](https://github.com/nskbogdanl/Wakeword-speech-transcriber)
-
 ## Notes
 - Fully offline after model download
 - Accuracy depends on microphone, environment noise and size of the model
+
+## Author
+
+Bogdan Lomp
+GitHub: [Wakeword-speech-transcriber](https://github.com/nskbogdanl/Wakeword-speech-transcriber)
